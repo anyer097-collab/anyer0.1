@@ -1,0 +1,10 @@
+{
+  "name": "Anyer0.1",
+  "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "postCreateCommand": "pip install torch transformers accelerate bitsandbytes",
+  "forwardPorts": [8888],
+  "remoteUser": "vscode"
+}
